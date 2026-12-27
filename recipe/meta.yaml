@@ -3,7 +3,7 @@
 
 package:
   name: r-smoof
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: c5a26f69ed23b16aa3ee98f045deb0de0b97a0bd1d2aac101c31e684afcb2801
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
